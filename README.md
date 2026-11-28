@@ -1,10 +1,5 @@
-# gateway
 
-*Wandering interests, typically looking for ways to speed things up.*
-
----
-
-## The `p*`erformance Suite
+##`p*`erformance
 
 A family of **zero-external-dependency**, runtime dispatched **SIMD** drop-in replacements for widely used pure-Python and Go hot paths. (`AVX2` / `SSE2` / `ARM64 NEON` + scalar fallback)
 
