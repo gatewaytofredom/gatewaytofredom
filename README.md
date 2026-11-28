@@ -4,11 +4,11 @@
 
 ---
 
-## The `p*` Performance Suite
+## The `p*`erformance Suite
 
-**`p`** stands for **performance**: a family of **zero-external-dependency**, runtime-dispatched **SIMD** (`AVX2` / `SSE2` / `ARM64 NEON` + scalar fallback) drop-in replacements for widely used pure-Python and Go hot paths.
+A family of **zero-external-dependency**, runtime dispatched **SIMD** drop-in replacements for widely used pure-Python and Go hot paths. (`AVX2` / `SSE2` / `ARM64 NEON` + scalar fallback)
 
-Every release is verified across a **3-tier physical hardware matrix** — Intel Core i5-12400 (`AVX2`), Apple M4 (`ARM64 NEON`), and an Intel Atom x5-Z8350 (`SSE2` non-AVX `SIGILL` gate) — and shadow-tested locally against full upstream test suites.
+Every release is verified using 3 different physical systems — Intel Core i5-12400 (`AVX2`), Apple M4 (`ARM64 NEON`), and an Intel Atom x5-Z8350 (`SSE2` non-AVX `SIGILL` gate) and then shadow tested locally against full upstream test suites.
 
 ### Python (`cp39-abi3`, `gil_used = false`, PEP 561 typed)
 
@@ -31,10 +31,3 @@ Every release is verified across a **3-tier physical hardware matrix** — Intel
 | **[`pjson`](https://github.com/gatewaytofredom/pjson)** | Zero-dep streaming partial JSON parser in Go (`1.33 GB/s` AVX2, `1.62 GB/s` Apple M4 NEON, `-tags purego` fallback) |
 | **[`per-cpu-optimized-ggml-kernels`](https://github.com/gatewaytofredom/per-cpu-optimized-ggml-kernels)** | Hand-tuned per-microarchitecture assembly kernels for `ggml` |
 
----
-
-### Design Principles
-- **Zero transitive runtime dependencies** — stdlib only in Go; `pyo3` only in Python wheels.
-- **No `SIGILL` surprises** — runtime feature detection (`AVX2` → `SSE2` → scalar; `NEON` on ARM64), verified on real non-AVX hardware.
-- **Drop-in contracts** — differential fuzzing (`Hypothesis` / `testing.F`), adversarial/DoS tests, multi-threaded concurrency, and leak checks.
-- **Verifiable releases** — SSH-signed commits/tags, PyPI Trusted Publishing (OIDC), and SLSA build provenance attestations.
