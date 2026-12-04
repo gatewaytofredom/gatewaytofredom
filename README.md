@@ -3,11 +3,11 @@
 
 A family of **zero-external-dependency**, runtime dispatched **SIMD** drop-in replacements for widely used pure-Python and Go hot paths. (`AVX2` / `SSE2` / `ARM64 NEON` + scalar fallback)
 
-Every release is verified using 3 different physical systems — Intel Core i5-12400 (`AVX2`), Apple M4 (`ARM64 NEON`), and an Intel Atom x5-Z8350 (`SSE2` non-AVX `SIGILL` gate) and then shadow tested locally against full upstream test suites.
+Every release is verified using 3 different  systems Intel Core i5-12400 (`AVX2`), Apple M4 (`ARM64 NEON`), and an Intel Atom x5-Z8350 (`SSE2` non-AVX `SIGILL` gate)
 
 ### Python (`cp39-abi3`, `gil_used = false`, PEP 561 typed)
 
-| Package | Drop-In For | Headline Speedup | Shadow-Tested Against |
+| Package | Drop-In For | Speedup | Tested Against |
 |---|---|---:|---|
 | **[`ppackaging`](https://github.com/gatewaytofredom/ppackaging)** | `packaging` | **1.6×–18.5×** | `pip-audit`, `pip-tools`, `pdm` |
 | **[`pidna`](https://github.com/gatewaytofredom/pidna)** | `idna` | **68×–418×** | `urllib3`, `requests`, `email-validator` |
