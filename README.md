@@ -1,3 +1,7 @@
+hi im gateway
+sometimes i make things, sometimes things make things for me
+
+these are some of those things;
 
 ## `p*`erformance
 
