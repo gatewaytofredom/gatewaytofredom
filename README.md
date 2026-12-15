@@ -1,10 +1,10 @@
-hi,
+Hi,
 
-im gateway
+Im gateway
 
-sometimes i make things, sometimes things make things for me
+sometimes i make things, sometimes things make things.
 
-these are some of those things;
+These are some of those things;
 
 ## `p*`erformance
 
