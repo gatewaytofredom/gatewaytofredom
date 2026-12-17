@@ -1,7 +1,5 @@
 Hi,
 
-Im gateway
-
 sometimes i make things, sometimes things make things.
 
 These are some of those things;
